@@ -17,10 +17,26 @@ return new class extends Migration
             $table->string('email')->unique();
             $table->timestamp('email_verified_at')->nullable();
             $table->string('password');
+<<<<<<< HEAD
+=======
+            
+            // User Role
+            $table->enum('role', ['admin', 'seller', 'buyer'])->default('buyer'); 
+
+            // Student-specific data (Buyer only)
+            // We use nullable() so Admins/Sellers aren't forced to have these values
+            $table->string('grade_level')->nullable(); 
+            $table->string('monthly_budget')->nullable(); 
+
+>>>>>>> 3b1ef01dc1bf4e926e34d3cd705e511484a5da93
             $table->rememberToken();
             $table->timestamps();
         });
 
+<<<<<<< HEAD
+=======
+        // Standard Laravel Security Tables
+>>>>>>> 3b1ef01dc1bf4e926e34d3cd705e511484a5da93
         Schema::create('password_reset_tokens', function (Blueprint $table) {
             $table->string('email')->primary();
             $table->string('token');
@@ -46,4 +62,8 @@ return new class extends Migration
         Schema::dropIfExists('password_reset_tokens');
         Schema::dropIfExists('sessions');
     }
+<<<<<<< HEAD
 };
+=======
+};
+>>>>>>> 3b1ef01dc1bf4e926e34d3cd705e511484a5da93

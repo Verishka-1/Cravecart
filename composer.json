@@ -20,7 +20,12 @@
         "laravel/sail": "^1.41",
         "mockery/mockery": "^1.6",
         "nunomaduro/collision": "^8.6",
+<<<<<<< HEAD
         "phpunit/phpunit": "^11.5.50"
+=======
+        "pestphp/pest": "^3.8",
+        "pestphp/pest-plugin-laravel": "^3.2"
+>>>>>>> 3b1ef01dc1bf4e926e34d3cd705e511484a5da93
     },
     "autoload": {
         "psr-4": {
